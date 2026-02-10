@@ -22,7 +22,7 @@ student_profile:
 # Day 2 - Beginner OM Chanting Lesson Plan (Teacher Version)
 
 ## 1) Teaching Goal
-Build clean OM chanting mechanics without unintended Ujjayi, while keeping a moderate core-focused workout and consistent breath-control tracking (hiss pre/post).
+Build clean OM chanting mechanics without unintended Ujjayi, while keeping a moderate core-focused workout and consistent breath-control tracking (hiss pre/post). X
 
 ## 2) Locked Constraints for This Session
 - No Ujjayi during OM or prep drills.
