@@ -1,0 +1,10 @@
+row_number,field,label,value,error_type,message
+4,appCode,appCode,,missing_required,appCode is required.
+2,appCode,appCode,APP001,duplicate,"appCode value 'APP001' is duplicated on rows 2, 3."
+3,appCode,appCode,app001,duplicate,"appCode value 'APP001' is duplicated on rows 2, 3."
+5,name,name,,missing_required,name is required.
+2,name,name,Billing App,duplicate,"name value 'Billing App' is duplicated on rows 2, 8."
+8,name,name,billing app,duplicate,"name value 'Billing App' is duplicated on rows 2, 8."
+4,cExposure,cExposure,,missing_required,cExposure is required.
+5,cExposure,cExposure,internet facing,invalid_value,cExposure must be one of: Non-Internet Facing; Internet Facing.
+7,cExposure,cExposure, Internet Facing,invalid_value,cExposure must be one of: Non-Internet Facing; Internet Facing.

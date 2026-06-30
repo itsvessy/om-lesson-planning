@@ -1,0 +1,4 @@
+field,label,required,unique,case_sensitive,trim_for_duplicates,allowed_values
+appCode,appCode,true,true,false,false,
+name,name,true,true,false,false,
+cExposure,cExposure,true,false,false,false,Non-Internet Facing|Internet Facing

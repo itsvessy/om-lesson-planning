@@ -1,0 +1,9 @@
+appCode,name,cExposure,owner
+APP001,Billing App,Non-Internet Facing,Team A
+app001,Expenses Platform,Internet Facing,Team B
+,Missing Code App,,Team C
+APP003,,internet facing,Team D
+APP004,Analytics Hub,Non-Internet Facing,Team E
+ APP004 ,Analytics Hub With Spaces, Internet Facing,Team F
+APP005,billing app,Internet Facing,Team G
+,,,
